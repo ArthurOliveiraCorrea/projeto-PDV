@@ -1,0 +1,38 @@
+[
+  {
+    "codigo": "7891000100103",
+    "descricao": "Arroz 5 kg",
+    "preco": 29.9,
+    "quantidade": 2
+  },
+  {
+    "codigo": "7897517206086",
+    "descricao": "Molho de tomate tradicional - 300 g - Fugini",
+    "preco": 2.36,
+    "quantidade": 4
+  },
+  {
+    "codigo": "7898080640222",
+    "descricao": "Creme de Leite UHT Italac - 200g - Italac",
+    "preco": 3.74,
+    "quantidade": 19
+  },
+  {
+    "codigo": "7896301802923",
+    "descricao": "PAPEL HIG.COTTON FDAQ 30M L12P11",
+    "preco": 13.37,
+    "quantidade": 10
+  },
+  {
+    "codigo": "7891193010074",
+    "descricao": "Pão de Sanduíche Forma - 450g - Seven Boys, Wickbold",
+    "preco": 4.36,
+    "quantidade": 0
+  },
+  {
+    "codigo": "17319470105512",
+    "descricao": "caixa",
+    "preco": 36,
+    "quantidade": 0
+  }
+]

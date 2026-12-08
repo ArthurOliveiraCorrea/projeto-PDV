@@ -1,0 +1,14 @@
+{
+  "name": "pdv-supermercado",
+  "version": "1.0.0",
+  "description": "Sistema de ponto de venda para treinamento",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}

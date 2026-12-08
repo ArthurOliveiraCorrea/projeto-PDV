@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDV / Leitor de Código de Barras</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #17243a;
+            color: white;
+            margin: 0;
+            padding: 25px 15px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 24px;
+        }
+
+        p {
+            color: #c5d0df;
+        }
+
+        #reader {
+            background: white;
+            color: #17243a;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 25px auto;
+        }
+
+        select, button {
+            width: 100%;
+            padding: 15px;
+            margin: 7px 0;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+        }
+
+        select {
+            background: white;
+            color: #17243a;
+        }
+
+        button {
+            background: #2878d7;
+            color: white;
+            font-weight: bold;
+        }
+
+        button:disabled, select:disabled {
+            opacity: 0.5;
+        }
+
+        #status {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Leitor de Produtos</h1>
+
+        <p>Escolha onde deseja enviar o código de barras:</p>
+
+        <select id="modoLeitura">
+            <option value="estoque">Entrada no estoque</option>
+            <option value="caixa">Venda no caixa</option>
+        </select>
+
+        <div id="reader"></div>
+
+        <button id="iniciar">Ativar câmera</button>
+
+        <button id="parar" disabled>Parar câmera</button>
+
+        <p id="status">Aguardando ativação da câmera...</p>
+
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="https://unpkg.com/html5-qrcode"></script>
+
+    <script src="phone.js"></script>
+
+</body>
+</html>

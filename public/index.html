@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDV - Caixa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div>
+            <h2>SUPERMERCADO CENTRAL</h2>
+            <span>Sistema de Frente de Caixa</span>
+        </div>
+
+        <a href="leitor.html" target="_blank">
+            Abrir leitor móvel
+        </a>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="caixa">
+
+            <h1>Caixa 01</h1>
+
+            <div class="scanner">
+
+                <label>Código de barras</label>
+
+                <div class="campo-codigo">
+
+                    <input
+                        type="text"
+                        id="barcode"
+                        placeholder="Digite ou escaneie o código"
+                        minlength="3"
+                        maxlength="100"
+                        autofocus
+                    >
+                    <button id="addBtn">
+                        Adicionar
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Preço</th>
+                        <th>Quantidade</th>
+                        <th>Total</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody id="cart">
+
+                    <tr>
+                        <td colspan="5">
+                            Nenhum produto adicionado.
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+
+            <div class="acoes">
+
+                <button id="clearBtn">
+                    Cancelar venda
+                </button>
+
+                <button id="finishBtn">
+                    Finalizar venda
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <aside class="resumo">
+
+            <h3>Resumo da compra</h3>
+
+            <p>Total a pagar</p>
+
+            <h1 id="grandTotal">R$ 0,00</h1>
+
+            <div>
+                Quantidade de itens:
+                <strong id="itemCount">0</strong>
+            </div>
+
+            <hr>
+
+            <label>Forma de pagamento</label>
+
+            <select id="payment">
+
+                <option>Dinheiro</option>
+                <option>Pix (simulado)</option>
+                <option>Cartão de débito (simulado)</option>
+                <option>Cartão de crédito (simulado)</option>
+
+            </select>
+
+            <p class="aviso">
+                Sistema educacional. Pagamentos apenas simulados.
+            </p>
+
+        </aside>
+
+    </main>
+
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
